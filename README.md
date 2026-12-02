@@ -3,16 +3,10 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg">
     <img src="assets/profile-hero-light.svg" width="100%" alt="Koomball. Founder and owner of MENZEEKO. I make Najova, a programming language, and NylonLabs, a suite of desktop apps. Australia.">
   </picture>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-projects-dark.svg">
     <img src="assets/profile-projects-light.svg" width="100%" alt="What I'm building. Najova: a programming language that reads like what it does, for web pages, the server behind them and their data, with mistakes that say how to fix them (najova.com). NylonLabs: a suite of desktop apps for work, school and making things: documents, spreadsheets, slides, animation and 3D building, all opened from one hub (labs.nylontech.net).">
   </picture>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-languages-dark.svg">
     <img src="assets/profile-languages-light.svg" width="100%" alt="Languages: Najova (creator), JavaScript, Godot, PHP, BDScript 2 and Rust.">
