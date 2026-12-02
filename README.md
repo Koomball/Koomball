@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg">
-    <img src="assets/profile-hero-light.svg" width="100%" alt="Koomball. Founder and owner of MENZEEKO. I make Najova, a programming language, and NylonLabs, a suite of desktop apps. Melbourne, Australia.">
+    <img src="assets/profile-hero-light.svg" width="100%" alt="Koomball. Founder and owner of MENZEEKO. I make Najova, a programming language, and NylonLabs, a suite of desktop apps. Australia.">
   </picture>
 </p>
 
@@ -32,7 +32,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-languages-dark.svg">
-    <img src="assets/profile-languages-light.svg" width="100%" alt="Languages: Najova (creator), JavaScript, Godot, PHP and BDScript 2.">
+    <img src="assets/profile-languages-light.svg" width="100%" alt="Languages: Najova (creator), JavaScript, Godot, PHP, BDScript 2 and Rust.">
   </picture>
 </p>
 
