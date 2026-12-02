@@ -5,16 +5,12 @@
   </picture>
 </p>
 
-<br>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-projects-dark.svg">
     <img src="assets/profile-projects-light.svg" width="100%" alt="What I'm building. Najova: a programming language that reads like what it does, for web pages, the server behind them and their data, with mistakes that say how to fix them (najova.com). NylonLabs: a suite of desktop apps for work, school and making things: documents, spreadsheets, slides, animation and 3D building, all opened from one hub (labs.nylontech.net).">
   </picture>
 </p>
-
-<br>
 
 <p align="center">
   <picture>
