@@ -12,11 +12,3 @@
     <img src="assets/profile-languages-light.svg" width="100%" alt="Languages: Najova (creator), JavaScript, Godot, PHP, BDScript 2 and Rust.">
   </picture>
 </p>
-
-<p align="center">
-  <sub>Also by me: <a href="https://github.com/Koomball/BDFD-Variables-With-Json">BDFD Variables with JSON</a>, a guide for Bot Designer for Discord.</sub>
-</p>
-
-<p align="center">
-  <a href="https://menzeeko.com">MENZEEKO</a> | <a href="https://labs.nylontech.net">NylonLabs</a> | <a href="https://najova.com">Najova</a>
-</p>
